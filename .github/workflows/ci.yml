@@ -57,5 +57,5 @@ jobs:
     secrets: inherit
     with:
       targets: default
-      # Measured 311 derivations on a cold cache (2026-10-08): zebrad_c.dll's vendored crates.
-      cold-derivation-budget: 375
+      # Zebra 8.0.0 expanded zebrad_c's crate graph (+12 crates over 7.1.0; keep headroom for Windows FODs).
+      cold-derivation-budget: 565

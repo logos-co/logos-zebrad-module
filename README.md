@@ -66,7 +66,7 @@ for params of another shape, and the node's own errors otherwise.
   `getnetworkinfo`, `getpeerinfo`, `ping`, `validateaddress`, `z_validateaddress`, `z_converttex`,
   `getstandardfee`, `getblocksubsidy`, `getdifficulty`, `z_listunifiedreceivers`, `gettxout`.
 - Regtest only, judged by the chain the node runs: `generate`, `generatetoaddress`, `submitblock`,
-  `getblocktemplate`, `invalidateblock`, `reconsiderblock`, `addnode`.
+  `getblocktemplate`, `invalidateblock`, `reconsiderblock`, `preciousblock`, `addnode`.
 - Never: `stop`, which would signal the whole host process (use this module's `stop()`), and
   `rpc.discover`.
 
@@ -91,7 +91,7 @@ first start in a host process hold until the module is reloaded.
 Networks are `mainnet` and `testnet`, plus `regtest` once its upgrades are named, by
 `configure("regtest", {"activationHeights":{"nu7":1}})` or by a `regtest.json` in the instance
 directory. Both use the wallet core's format:
-`{"overwinter":1,"sapling":1,"blossom":1,"heartwood":1,"canopy":1,"nu5":1,"nu6":1,"nu6_1":1,"nu6_2":1,"nu6_3":120,"nu7":null}`.
+`{"overwinter":1,"sapling":1,"blossom":1,"heartwood":1,"canopy":1,"nu5":1,"nu6":1,"nu6_1":1,"nu6_2":1,"nu6_3":120,"nu7":200,"nu8":null}`.
 The heights become Zebra's `[network.testnet_parameters.activation_heights]` (`NU5`,
 `"NU6.1"`, `"NU6.3"` and so on; `null` leaves an upgrade inactive). A non-empty
 `activationHeights` replaces the file. The file is read on each regtest call, so it can be
