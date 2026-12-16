@@ -6157,11 +6157,11 @@
         "rust-overlay": "rust-overlay_4"
       },
       "locked": {
-        "lastModified": 1797433927,
+        "lastModified": 1797436555,
         "narHash": "sha256-owGdDjlWjFNEy6db4ESBEhHHoTtdIPhWMfv7oek2G9Q=",
         "owner": "logos-co",
         "repo": "logos-zebra-nix",
-        "rev": "78c8cbb8d812e3215339f47aa6b67ac2769f7b80",
+        "rev": "2fc359547e956c2cf55e46293a6b6296eb19c57b",
         "type": "github"
       },
       "original": {
